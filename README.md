@@ -65,6 +65,7 @@ The original title of this section was views that haven't been updated in more t
 - [EditorConfig](https://github.com/slsrepo/EditorConfig): A Swift library for working with .editorconfig files
 - [IBeam](https://github.com/ChimeHQ/IBeam): A Swift library for multi-cursor support
 - [Borderline](https://github.com/chimeHQ/Borderline): Text line metrics and visualization
+- [MarkdownEditing](https://github.com/ttscoff/swift-markdown-editing-plus): Advanced Markdown typing behavior for AppKit text views
 
 ## Parsing
 
